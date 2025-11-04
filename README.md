@@ -6,6 +6,10 @@
 
 ※ 参考にしたページ：https://qiita.com/Maki-HamarukiLab/items/2f3230d5293beff2ca46
 
+<a href="https://glama.ai/mcp/servers/@iijimam/RAGandLLM-MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@iijimam/RAGandLLM-MCP/badge" alt="RAGandLLM-MCP MCP server" />
+</a>
+
 ## 含まれるコンポーネント
 
 ### ツール
@@ -89,4 +93,3 @@ Claude desktop の ファイル>設定>開発者 を開き「設定を編集」�
   }
 }
 ```
-
